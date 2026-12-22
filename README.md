@@ -9,6 +9,6 @@
 - `vulnerability/`: 2024년 취약점 가이드의 Markdown·JSON
 - `certificate-change/`: 인증서 변경·재발급 양식 변환본
 - `incident-report/`: 이용자정보 유출 신고 양식 변환본
-- `sources/metadata.json`: 공식 원문의 출처·크기·SHA-256 메타데이터
+- [`SOURCES.md`](SOURCES.md): 공식 게시물·법령 URL, 적용 경로, 원문 SHA-256
 
-PDF, HWP, ZIP 원본은 저장소에 포함하지 않습니다. 백데이터로 사용하는 Markdown·JSON 변환본만 저장하며, 제출할 때는 공식 게시 페이지의 원문을 사용하세요.
+PDF, HWP, ZIP 원본은 저장소에 포함하지 않습니다. 제출할 때는 `SOURCES.md`에서 연결한 공식 게시물과 법령의 최신 원문을 사용하세요.
